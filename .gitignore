@@ -1,0 +1,26 @@
+# ESP-IDF Build, Cache & Local Generated Files
+esp32-wroom/build/
+esp32-wroom/.cache/
+esp32-wroom/sdkconfig
+esp32-wroom/sdkconfig.old
+esp32-wroom/managed_components/
+
+# Python Bytecode & Virtual Environments
+**/__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Local IDE Settings (machine-specific paths & COM ports)
+.vscode/
+**/.vscode/
+.idea/
+
+# Runtime Recordings & OS Metadata
+stream_rec_*.csv
+current_profile_*.csv
+.DS_Store
+Thumbs.db

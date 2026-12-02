@@ -1,0 +1,342 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980">
+<defs>
+  <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#0B1120"/>
+    <stop offset="60%" stop-color="#111C33"/>
+    <stop offset="100%" stop-color="#0F172A"/>
+  </linearGradient>
+  <linearGradient id="espPcbGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#1E2430"/>
+    <stop offset="100%" stop-color="#12161F"/>
+  </linearGradient>
+  <linearGradient id="rfCanGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#E2E8F0"/>
+    <stop offset="50%" stop-color="#CBD5E1"/>
+    <stop offset="100%" stop-color="#94A3B8"/>
+  </linearGradient>
+  <linearGradient id="inaPcbGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C81E1E"/>
+    <stop offset="100%" stop-color="#991B1B"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="0" width="1600" height="980" rx="18" fill="#E2E8F0"/>
+<rect x="10" y="10" width="1580" height="960" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<g stroke="#E2E8F0" stroke-width="1" opacity="0.65">
+  <line x1="50" y1="100" x2="50" y2="965"/>
+  <line x1="90" y1="100" x2="90" y2="965"/>
+  <line x1="130" y1="100" x2="130" y2="965"/>
+  <line x1="170" y1="100" x2="170" y2="965"/>
+  <line x1="210" y1="100" x2="210" y2="965"/>
+  <line x1="250" y1="100" x2="250" y2="965"/>
+  <line x1="290" y1="100" x2="290" y2="965"/>
+  <line x1="330" y1="100" x2="330" y2="965"/>
+  <line x1="370" y1="100" x2="370" y2="965"/>
+  <line x1="410" y1="100" x2="410" y2="965"/>
+  <line x1="450" y1="100" x2="450" y2="965"/>
+  <line x1="490" y1="100" x2="490" y2="965"/>
+  <line x1="530" y1="100" x2="530" y2="965"/>
+  <line x1="570" y1="100" x2="570" y2="965"/>
+  <line x1="610" y1="100" x2="610" y2="965"/>
+  <line x1="650" y1="100" x2="650" y2="965"/>
+  <line x1="690" y1="100" x2="690" y2="965"/>
+  <line x1="730" y1="100" x2="730" y2="965"/>
+  <line x1="770" y1="100" x2="770" y2="965"/>
+  <line x1="810" y1="100" x2="810" y2="965"/>
+  <line x1="850" y1="100" x2="850" y2="965"/>
+  <line x1="890" y1="100" x2="890" y2="965"/>
+  <line x1="930" y1="100" x2="930" y2="965"/>
+  <line x1="970" y1="100" x2="970" y2="965"/>
+  <line x1="1010" y1="100" x2="1010" y2="965"/>
+  <line x1="1050" y1="100" x2="1050" y2="965"/>
+  <line x1="1090" y1="100" x2="1090" y2="965"/>
+  <line x1="1130" y1="100" x2="1130" y2="965"/>
+  <line x1="1170" y1="100" x2="1170" y2="965"/>
+  <line x1="1210" y1="100" x2="1210" y2="965"/>
+  <line x1="1250" y1="100" x2="1250" y2="965"/>
+  <line x1="1290" y1="100" x2="1290" y2="965"/>
+  <line x1="1330" y1="100" x2="1330" y2="965"/>
+  <line x1="1370" y1="100" x2="1370" y2="965"/>
+  <line x1="1410" y1="100" x2="1410" y2="965"/>
+  <line x1="1450" y1="100" x2="1450" y2="965"/>
+  <line x1="1490" y1="100" x2="1490" y2="965"/>
+  <line x1="1530" y1="100" x2="1530" y2="965"/>
+  <line x1="1570" y1="100" x2="1570" y2="965"/>
+  <line x1="15" y1="140" x2="1585" y2="140"/>
+  <line x1="15" y1="180" x2="1585" y2="180"/>
+  <line x1="15" y1="220" x2="1585" y2="220"/>
+  <line x1="15" y1="260" x2="1585" y2="260"/>
+  <line x1="15" y1="300" x2="1585" y2="300"/>
+  <line x1="15" y1="340" x2="1585" y2="340"/>
+  <line x1="15" y1="380" x2="1585" y2="380"/>
+  <line x1="15" y1="420" x2="1585" y2="420"/>
+  <line x1="15" y1="460" x2="1585" y2="460"/>
+  <line x1="15" y1="500" x2="1585" y2="500"/>
+  <line x1="15" y1="540" x2="1585" y2="540"/>
+  <line x1="15" y1="580" x2="1585" y2="580"/>
+  <line x1="15" y1="620" x2="1585" y2="620"/>
+  <line x1="15" y1="660" x2="1585" y2="660"/>
+  <line x1="15" y1="700" x2="1585" y2="700"/>
+  <line x1="15" y1="740" x2="1585" y2="740"/>
+  <line x1="15" y1="780" x2="1585" y2="780"/>
+  <line x1="15" y1="820" x2="1585" y2="820"/>
+  <line x1="15" y1="860" x2="1585" y2="860"/>
+  <line x1="15" y1="900" x2="1585" y2="900"/>
+  <line x1="15" y1="940" x2="1585" y2="940"/>
+</g>
+<rect x="10" y="10" width="1580" height="88" rx="14" fill="url(#headerGrad)"/>
+<rect x="10" y="76" width="1580" height="22" fill="url(#headerGrad)"/>
+<line x1="10" y1="98" x2="1590" y2="98" stroke="#00F5D4" stroke-width="2.5"/>
+<text x="38" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="bold" fill="#F8FAFC">ESP32-WROOM-32 (30-Pin DevKit V1)  ↔  INA228 Current Oscilloscope Wiring Diagram</text>
+<text x="38" y="76" font-family="Consolas, Cascadia Code, monospace" font-size="13" fill="#94A3B8">I2C0 @ 1 MHz Fast-Mode Plus (400 kHz Fallback)  •  UART0 @ 921,600 Baud (8N1)  •  High-Side R500 (0.500 Ω) Shunt</text>
+<rect x="1272.0" y="30.0" width="292.0" height="38.0" rx="10.0" fill="#0F292E" stroke="#00F5D4" stroke-width="1.5"/>
+<text x="1418.0" y="55.8" text-anchor="middle" font-family="Consolas, Cascadia Code, monospace" font-size="13" font-weight="bold" fill="#00F5D4">VERIFIED HARDWARE PINOUT</text>
+<rect x="85" y="151" width="280" height="550" rx="14" fill="#94A3B8" fill-opacity="0.32"/>
+<rect x="80" y="145" width="280" height="550" rx="14" fill="url(#espPcbGrad)" stroke="#334155" stroke-width="2.5"/>
+<circle cx="98" cy="163" r="6" fill="#0F172A" stroke="#D97706" stroke-width="2"/>
+<circle cx="342" cy="163" r="6" fill="#0F172A" stroke="#D97706" stroke-width="2"/>
+<circle cx="98" cy="677" r="6" fill="#0F172A" stroke="#D97706" stroke-width="2"/>
+<circle cx="342" cy="677" r="6" fill="#0F172A" stroke="#D97706" stroke-width="2"/>
+<rect x="135" y="154" width="170" height="40" rx="4" fill="#0B0F17" stroke="#475569" stroke-width="1.2"/>
+<path d="M 152 186 L 152 163 L 170 163 L 170 182 L 188 182 L 188 163 L 206 163 L 206 182 L 224 182 L 224 163 L 242 163 L 242 182 L 260 182 L 260 163 L 285 163" fill="none" stroke="#F59E0B" stroke-width="2.2" stroke-linecap="square"/>
+<rect x="135" y="194" width="170" height="108" rx="6" fill="url(#rfCanGrad)" stroke="#64748B" stroke-width="1.8"/>
+<text x="220" y="242" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1E293B">ESP32-WROOM-32</text>
+<text x="220" y="263" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="#334155">DevKit V1 • 30-Pin</text>
+<text x="220" y="283" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#475569">240 MHz Dual-Core MCU</text>
+<rect x="93" y="325" width="22" height="330" rx="3" fill="#090D14" stroke="#334155" stroke-width="1"/>
+<rect x="325" y="325" width="22" height="330" rx="3" fill="#090D14" stroke="#334155" stroke-width="1"/>
+<rect x="99" y="331.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="121" y="340" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">EN</text>
+<rect x="99" y="353.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="121" y="362" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">VP</text>
+<rect x="99" y="375.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="121" y="384" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">VN</text>
+<rect x="99" y="397.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="121" y="406" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">D34</text>
+<rect x="99" y="419.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="121" y="428" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">D35</text>
+<rect x="99" y="441.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="121" y="450" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">D32</text>
+<rect x="99" y="463.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="121" y="472" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">D33</text>
+<rect x="99" y="485.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="121" y="494" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">D25</text>
+<rect x="99" y="507.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="121" y="516" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">D26</text>
+<rect x="99" y="529.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="121" y="538" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">D27</text>
+<rect x="99" y="551.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="121" y="560" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">D14</text>
+<rect x="99" y="573.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="121" y="582" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">D12</text>
+<rect x="99" y="595.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="121" y="604" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">D13</text>
+<rect x="99" y="617.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="121" y="626" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">GND</text>
+<rect x="99" y="639.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="121" y="648" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#FCA5A5">VIN</text>
+<rect x="331" y="331.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="319" y="340" text-anchor="end" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">D23</text>
+<rect x="274" y="349" width="47" height="18" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1.4"/>
+<text x="316" y="362" text-anchor="end" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#0F172A">D22</text>
+<circle cx="336" cy="358" r="6.5" fill="#D97706" stroke="#FFFFFF" stroke-width="1.8"/>
+<rect x="331" y="375.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="319" y="384" text-anchor="end" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">TX0</text>
+<rect x="331" y="397.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="319" y="406" text-anchor="end" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">RX0</text>
+<rect x="274" y="415" width="47" height="18" rx="4" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.4"/>
+<text x="316" y="428" text-anchor="end" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#0F172A">D21</text>
+<circle cx="336" cy="424" r="6.5" fill="#0284C7" stroke="#FFFFFF" stroke-width="1.8"/>
+<rect x="331" y="441.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="319" y="450" text-anchor="end" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">D19</text>
+<rect x="331" y="463.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="319" y="472" text-anchor="end" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">D18</text>
+<rect x="331" y="485.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="319" y="494" text-anchor="end" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">D5</text>
+<rect x="331" y="507.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="319" y="516" text-anchor="end" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">TX2</text>
+<rect x="331" y="529.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="319" y="538" text-anchor="end" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">RX2</text>
+<rect x="331" y="551.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="319" y="560" text-anchor="end" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">D4</text>
+<rect x="331" y="573.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="319" y="582" text-anchor="end" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">D2</text>
+<rect x="331" y="595.5" width="10" height="9" rx="1.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<text x="319" y="604" text-anchor="end" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#94A3B8">D15</text>
+<rect x="274" y="613" width="47" height="18" rx="4" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.4"/>
+<text x="316" y="626" text-anchor="end" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#0F172A">GND</text>
+<circle cx="336" cy="622" r="6.5" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.8"/>
+<rect x="274" y="635" width="47" height="18" rx="4" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.4"/>
+<text x="316" y="648" text-anchor="end" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#0F172A">3V3</text>
+<circle cx="336" cy="644" r="6.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.8"/>
+<rect x="198" y="568" width="44" height="44" rx="4" fill="#0B0F17" stroke="#475569" stroke-width="1.2"/>
+<text x="220" y="588" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" fill="#CBD5E1">CP2102</text>
+<text x="220" y="601" text-anchor="middle" font-family="Consolas, monospace" font-size="8.5" fill="#94A3B8">UART0</text>
+<rect x="136" y="664" width="36" height="18" rx="3" fill="#CBD5E1" stroke="#475569" stroke-width="1.2"/>
+<text x="154" y="676" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" fill="#0F172A">EN</text>
+<rect x="268" y="664" width="38" height="18" rx="3" fill="#CBD5E1" stroke="#475569" stroke-width="1.2"/>
+<text x="287" y="676" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="bold" fill="#0F172A">BOOT</text>
+<rect x="186" y="662" width="68" height="44" rx="5" fill="#CBD5E1" stroke="#475569" stroke-width="2"/>
+<rect x="196" y="672" width="48" height="22" rx="3" fill="#475569"/>
+<text x="220" y="687" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="bold" fill="#F8FAFC">USB</text>
+<line x1="220" y1="706" x2="220" y2="802" stroke="#334155" stroke-width="7" stroke-linecap="round"/>
+<line x1="220" y1="706" x2="220" y2="802" stroke="#38BDF8" stroke-width="2.2" stroke-dasharray="6,4"/>
+<polygon points="220.0,713.5 215.3,726.5 224.7,726.5" fill="#0284C7"/>
+<polygon points="220.0,796.5 215.3,783.5 224.7,783.5" fill="#0284C7"/>
+<rect x="234.0" y="737.0" width="188.0" height="26.0" rx="8.0" fill="#EFF6FF" stroke="#0284C7" stroke-width="1.5"/>
+<text x="328.0" y="754.7" text-anchor="middle" font-family="Consolas, Cascadia Code, monospace" font-size="11" font-weight="bold" fill="#0369A1">USB • 921,600 baud</text>
+<rect x="59" y="806" width="332" height="118" rx="12" fill="#94A3B8" fill-opacity="0.25"/>
+<rect x="55" y="802" width="332" height="118" rx="12" fill="#FFFFFF" stroke="#334155" stroke-width="2"/>
+<rect x="55" y="802" width="332" height="32" rx="12" fill="#0F172A"/>
+<rect x="55" y="820" width="332" height="14" fill="#0F172A"/>
+<text x="221" y="823" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#00F5D4">Host PC — Obsidian Precision Lab UI</text>
+<text x="72" y="855" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#0F172A">• UART0: 921,600 bps (8N1 • CRC-16)</text>
+<text x="72" y="877" font-family="Consolas, monospace" font-size="11.5" fill="#334155">• Frame: 491 B (80 samples + VBUS + Temp)</text>
+<text x="72" y="899" font-family="Consolas, monospace" font-size="11.5" fill="#334155">• Auto-Reset Guard: DTR=False, RTS=False</text>
+<rect x="655" y="274" width="280" height="298" rx="10" fill="#94A3B8" fill-opacity="0.32"/>
+<rect x="650" y="268" width="280" height="298" rx="10" fill="url(#inaPcbGrad)" stroke="#7F1D1D" stroke-width="2.5"/>
+<circle cx="686" cy="360" r="18.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<circle cx="686" cy="360" r="12.5" fill="#F8FAFC"/>
+<circle cx="894" cy="360" r="18.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<circle cx="894" cy="360" r="12.5" fill="#F8FAFC"/>
+<circle cx="672" cy="544" r="11.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<circle cx="672" cy="544" r="5.5" fill="#F8FAFC"/>
+<circle cx="908" cy="544" r="11.5" fill="#FBBF24" stroke="#92400E" stroke-width="1"/>
+<circle cx="908" cy="544" r="5.5" fill="#F8FAFC"/>
+<rect x="666" y="246" width="122" height="78" rx="5" fill="#16A34A" stroke="#14532D" stroke-width="2.2"/>
+<rect x="668" y="302" width="118" height="20" rx="3" fill="#14532D"/>
+<circle cx="696" cy="276" r="14.5" fill="#E2E8F0" stroke="#475569" stroke-width="1.8"/>
+<line x1="687.5" y1="267.5" x2="704.5" y2="284.5" stroke="#475569" stroke-width="2.4"/>
+<line x1="691" y1="281" x2="701" y2="271" stroke="#64748B" stroke-width="1.4"/>
+<circle cx="758" cy="276" r="14.5" fill="#E2E8F0" stroke="#475569" stroke-width="1.8"/>
+<line x1="749.5" y1="267.5" x2="766.5" y2="284.5" stroke="#475569" stroke-width="2.4"/>
+<line x1="753" y1="281" x2="763" y2="271" stroke="#64748B" stroke-width="1.4"/>
+<text x="727" y="316" text-anchor="middle" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#FFFFFF">GREEN: IN+</text>
+<rect x="792" y="246" width="122" height="78" rx="5" fill="#2563EB" stroke="#1E3A8A" stroke-width="2.2"/>
+<rect x="794" y="302" width="118" height="20" rx="3" fill="#1E3A8A"/>
+<circle cx="822" cy="276" r="14.5" fill="#E2E8F0" stroke="#475569" stroke-width="1.8"/>
+<line x1="813.5" y1="267.5" x2="830.5" y2="284.5" stroke="#475569" stroke-width="2.4"/>
+<line x1="817" y1="281" x2="827" y2="271" stroke="#64748B" stroke-width="1.4"/>
+<circle cx="884" cy="276" r="14.5" fill="#E2E8F0" stroke="#475569" stroke-width="1.8"/>
+<line x1="875.5" y1="267.5" x2="892.5" y2="284.5" stroke="#475569" stroke-width="2.4"/>
+<line x1="879" y1="281" x2="889" y2="271" stroke="#64748B" stroke-width="1.4"/>
+<text x="853" y="316" text-anchor="middle" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#FFFFFF">BLUE: IN-</text>
+<path d="M 758 324 L 758 358 M 822 324 L 822 358" stroke="#FCA5A5" stroke-width="6" stroke-linecap="round"/>
+<rect x="730" y="338" width="18" height="38" rx="2" fill="#E2E8F0" stroke="#64748B" stroke-width="1.2"/>
+<rect x="832" y="338" width="18" height="38" rx="2" fill="#E2E8F0" stroke="#64748B" stroke-width="1.2"/>
+<rect x="744" y="336" width="92" height="42" rx="3" fill="#111827" stroke="#475569" stroke-width="1.5"/>
+<text x="790" y="363" text-anchor="middle" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#F8FAFC">R500</text>
+<text x="790" y="393" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#FEF08A">Shunt = 0.500 Ω</text>
+<rect x="666" y="424" width="68" height="46" rx="4" fill="#7F1D1D" stroke="#FCA5A5" stroke-width="1"/>
+<text x="700" y="443" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="bold" fill="#FFFFFF">A0 / A1</text>
+<text x="700" y="460" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#FDE68A">0x40</text>
+<rect x="756" y="418" width="8" height="4" fill="#E2E8F0"/>
+<rect x="816" y="418" width="8" height="4" fill="#E2E8F0"/>
+<rect x="756" y="428" width="8" height="4" fill="#E2E8F0"/>
+<rect x="816" y="428" width="8" height="4" fill="#E2E8F0"/>
+<rect x="756" y="438" width="8" height="4" fill="#E2E8F0"/>
+<rect x="816" y="438" width="8" height="4" fill="#E2E8F0"/>
+<rect x="756" y="448" width="8" height="4" fill="#E2E8F0"/>
+<rect x="816" y="448" width="8" height="4" fill="#E2E8F0"/>
+<rect x="756" y="458" width="8" height="4" fill="#E2E8F0"/>
+<rect x="816" y="458" width="8" height="4" fill="#E2E8F0"/>
+<rect x="763" y="412" width="54" height="58" rx="4" fill="#18181B" stroke="#64748B" stroke-width="1.5"/>
+<circle cx="772" cy="421" r="2.5" fill="#94A3B8"/>
+<text x="790" y="440" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#F8FAFC">INA228</text>
+<text x="790" y="456" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#38BDF8">20-BIT</text>
+<rect x="846" y="424" width="68" height="46" rx="4" fill="#7F1D1D" stroke="#FCA5A5" stroke-width="1"/>
+<text x="880" y="443" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="bold" fill="#FFFFFF">ALERT</text>
+<text x="880" y="460" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#FECACA">Unwired*</text>
+<text x="790" y="492" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#FEE2E2">INA228 High-Side Power/Current Monitor</text>
+<rect x="706" y="528" width="168" height="30" rx="4" fill="#111827" stroke="#374151" stroke-width="1.6"/>
+<text x="730" y="521" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FFFFFF">GND</text>
+<circle cx="730" cy="543" r="6.8" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.8"/>
+<text x="770" y="521" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FFFFFF">SCL</text>
+<circle cx="770" cy="543" r="6.8" fill="#D97706" stroke="#FFFFFF" stroke-width="1.8"/>
+<text x="810" y="521" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FFFFFF">SDA</text>
+<circle cx="810" cy="543" r="6.8" fill="#0284C7" stroke="#FFFFFF" stroke-width="1.8"/>
+<text x="850" y="521" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FFFFFF">VCC</text>
+<circle cx="850" cy="543" r="6.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.8"/>
+<rect x="1114" y="149" width="436" height="172" rx="12" fill="#94A3B8" fill-opacity="0.25"/>
+<rect x="1110" y="145" width="436" height="172" rx="12" fill="#FFFFFF" stroke="#16A34A" stroke-width="2.2"/>
+<rect x="1110" y="145" width="436" height="34" rx="12" fill="#14532D"/>
+<rect x="1110" y="165" width="436" height="14" fill="#14532D"/>
+<text x="1328" y="167" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">DC Power Supply / Battery Source</text>
+<circle cx="1110" cy="204" r="7" fill="#16A34A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1126" y="209" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#15803D">(+) V_SUPPLY OUT  →  INA228 Green (IN+)</text>
+<text x="1126" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Supported Bus Range: 0 V – 85 V DC (3.3V / 5V / LiPo / Coin Cell)</text>
+<circle cx="1110" cy="282" r="7" fill="#0F172A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1126" y="287" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#0F172A">(-) GND RETURN    →  Common Ground Bus</text>
+<rect x="1114" y="389" width="436" height="182" rx="12" fill="#94A3B8" fill-opacity="0.25"/>
+<rect x="1110" y="385" width="436" height="182" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.2"/>
+<rect x="1110" y="385" width="436" height="34" rx="12" fill="#1E3A8A"/>
+<rect x="1110" y="405" width="436" height="14" fill="#1E3A8A"/>
+<text x="1328" y="407" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">Load / Device Under Test (DUT)</text>
+<circle cx="1110" cy="450" r="7" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1126" y="455" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#1D4ED8">(+) DUT VDD / V+  ←  INA228 Blue (IN-)</text>
+<text x="1126" y="484" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Profiles Deep Sleep (µA) + Radio TX Bursts (mA) Simultaneously</text>
+<circle cx="1110" cy="532" r="7" fill="#0F172A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1126" y="537" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#0F172A">(-) DUT GND       →  Common Ground Bus</text>
+<rect x="1114" y="629" width="436" height="295" rx="12" fill="#94A3B8" fill-opacity="0.22"/>
+<rect x="1110" y="625" width="436" height="295" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<rect x="1110" y="625" width="436" height="34" rx="12" fill="#1E293B"/>
+<rect x="1110" y="645" width="436" height="14" fill="#1E293B"/>
+<text x="1328" y="647" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#F8FAFC">Verified Engineering Specs (R500 = 0.500 Ω)</text>
+<text x="1126" y="684" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#0F766E">Range 1 (Hi-Res ±40.96 mV):</text>
+<text x="1126" y="703" font-family="Consolas, monospace" font-size="11.5" fill="#334155">  ±81.92 mA max  •  156.25 nA / LSB</text>
+<text x="1126" y="731" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#1D4ED8">Range 0 (Hi-Peak ±163.84 mV):</text>
+<text x="1126" y="750" font-family="Consolas, monospace" font-size="11.5" fill="#334155">  ±327.68 mA max •  625.00 nA / LSB</text>
+<text x="1126" y="778" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#B45309">I2C0 Bus Config:</text>
+<text x="1126" y="797" font-family="Consolas, monospace" font-size="11.5" fill="#334155">  1 MHz FM+ (400 kHz fallback) • Addr 0x40</text>
+<text x="1126" y="825" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#475569">*ALERT Pin Note:</text>
+<text x="1126" y="844" font-family="Consolas, monospace" font-size="11.5" fill="#334155">  No GPIO wire needed; HW_ALERT read via I2C</text>
+<text x="1126" y="872" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#0F172A">Terminal Polarity:</text>
+<text x="1126" y="891" font-family="Consolas, monospace" font-size="11.5" fill="#334155">  Green = IN+ (PSU+)  │  Blue = IN- (Load+)</text>
+<path d="M 336.0 358.0 L 575.0 358.0 Q 585.0 358.0 585.0 368.0 L 585.0 644.0 Q 585.0 654.0 595.0 654.0 L 760.0 654.0 Q 770.0 654.0 770.0 644.0 L 770.0 543.0" fill="none" stroke="#D97706" stroke-width="4.2" stroke-linecap="round"/>
+<rect x="366.0" y="322.0" width="208.0" height="26.0" rx="8.0" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+<text x="470.0" y="339.7" text-anchor="middle" font-family="Consolas, Cascadia Code, monospace" font-size="12" font-weight="bold" fill="#B45309">GPIO 22 (D22) ↔ SCL</text>
+<path d="M 336.0 424.0 L 535.0 424.0 Q 545.0 424.0 545.0 434.0 L 545.0 676.0 Q 545.0 686.0 555.0 686.0 L 800.0 686.0 Q 810.0 686.0 810.0 676.0 L 810.0 543.0" fill="none" stroke="#0284C7" stroke-width="4.2" stroke-linecap="round"/>
+<rect x="366.0" y="388.0" width="208.0" height="26.0" rx="8.0" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5"/>
+<text x="470.0" y="405.7" text-anchor="middle" font-family="Consolas, Cascadia Code, monospace" font-size="12" font-weight="bold" fill="#0369A1">GPIO 21 (D21) ↔ SDA</text>
+<path d="M 336.0 644.0 L 495.0 644.0 Q 505.0 644.0 505.0 654.0 L 505.0 708.0 Q 505.0 718.0 515.0 718.0 L 840.0 718.0 Q 850.0 718.0 850.0 708.0 L 850.0 543.0" fill="none" stroke="#DC2626" stroke-width="4.5" stroke-linecap="round"/>
+<rect x="595.0" y="705.0" width="210.0" height="26.0" rx="8.0" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+<text x="700.0" y="722.7" text-anchor="middle" font-family="Consolas, Cascadia Code, monospace" font-size="12" font-weight="bold" fill="#B91C1C">ESP32 3V3 → INA228 VCC</text>
+<rect x="500" y="746" width="490" height="50" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+<polygon points="526,756 516,774 536,774" fill="#DC2626"/>
+<text x="526" y="772" text-anchor="middle" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#FFFFFF">!</text>
+<text x="756" y="768" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#B91C1C">3.3V LOGIC ONLY — Connect VCC strictly to ESP32 3V3 (NEVER 5V / VIN)</text>
+<text x="745" y="787" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#991B1B">Prevents 5V I2C pull-up overvoltage damage to ESP32 GPIO21 &amp; GPIO22</text>
+<path d="M 336.0 622.0 L 536.5 622.0 A 8.5 8.5 0 0 1 553.5 622.0 L 576.5 622.0 A 8.5 8.5 0 0 1 593.5 622.0 L 720.0 622.0 Q 730.0 622.0 730.0 612.0 L 730.0 543.0" fill="none" stroke="#0F172A" stroke-width="4.4" stroke-linecap="round"/>
+<rect x="366.0" y="584.0" width="154.0" height="26.0" rx="8.0" fill="#F1F5F9" stroke="#0F172A" stroke-width="1.5"/>
+<text x="443.0" y="601.7" text-anchor="middle" font-family="Consolas, Cascadia Code, monospace" font-size="12" font-weight="bold" fill="#0F172A">GND ↔ GND</text>
+<circle cx="455" cy="622" r="6" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.5"/>
+<path d="M 455.0 622.0 L 455.0 635.5 A 8.5 8.5 0 0 1 455.0 652.5 L 455.0 822.0 Q 455.0 832.0 465.0 832.0 L 1048.0 832.0 Q 1058.0 832.0 1058.0 822.0 L 1058.0 292.0 Q 1058.0 282.0 1068.0 282.0 L 1110.0 282.0" fill="none" stroke="#0F172A" stroke-width="4.2" stroke-linecap="round"/>
+<circle cx="1058" cy="532" r="6" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.5"/>
+<line x1="1058" y1="532" x2="1110" y2="532" stroke="#0F172A" stroke-width="4.2" stroke-linecap="round"/>
+<rect x="515.0" y="846.0" width="460.0" height="30.0" rx="9.0" fill="#F1F5F9" stroke="#0F172A" stroke-width="1.5"/>
+<text x="745.0" y="866.4" text-anchor="middle" font-family="Consolas, Cascadia Code, monospace" font-size="11.5" font-weight="bold" fill="#0F172A">COMMON GND RAIL  (Shared by ESP32, INA228, PSU- &amp; DUT- for VBUS)</text>
+<path d="M 1110.0 204.0 L 1099.0 204.0 Q 1090.0 204.0 1090.0 195.0 L 1090.0 176.0 Q 1090.0 166.0 1080.0 166.0 L 768.0 166.0 Q 758.0 166.0 758.0 176.0 L 758.0 262.0" fill="none" stroke="#16A34A" stroke-width="5.0" stroke-linecap="round"/>
+<polygon points="922.5,166.0 937.5,160.6 937.5,171.4" fill="#15803D"/>
+<polygon points="758.0,231.5 752.6,216.5 763.4,216.5" fill="#15803D"/>
+<rect x="790.0" y="126.0" width="274.0" height="28.0" rx="9.0" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.5"/>
+<text x="927.0" y="145.0" text-anchor="middle" font-family="Consolas, Cascadia Code, monospace" font-size="12" font-weight="bold" fill="#15803D">PSU (+)  →  GREEN Terminal (IN+)</text>
+<path d="M 822.0 262.0 L 822.0 224.0 Q 822.0 214.0 832.0 214.0 L 996.0 214.0 Q 1006.0 214.0 1006.0 224.0 L 1006.0 440.0 Q 1006.0 450.0 1016.0 450.0 L 1049.5 450.0 A 8.5 8.5 0 0 1 1066.5 450.0 L 1110.0 450.0" fill="none" stroke="#2563EB" stroke-width="5.0" stroke-linecap="round"/>
+<polygon points="822.0,228.5 816.6,243.5 827.4,243.5" fill="#1D4ED8"/>
+<polygon points="932.5,214.0 917.5,208.6 917.5,219.4" fill="#1D4ED8"/>
+<polygon points="1006.0,347.5 1000.6,332.5 1011.4,332.5" fill="#1D4ED8"/>
+<polygon points="1097.5,450.0 1082.5,444.6 1082.5,455.4" fill="#1D4ED8"/>
+<rect x="832.0" y="178.0" width="238.0" height="26.0" rx="8.0" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="951.0" y="195.7" text-anchor="middle" font-family="Consolas, Cascadia Code, monospace" font-size="11.5" font-weight="bold" fill="#1D4ED8">BLUE Terminal (IN-) → DUT (+)</text>
+<rect x="415" y="902" width="668" height="44" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<line x1="438" y1="924" x2="460" y2="924" stroke="#DC2626" stroke-width="4.5" stroke-linecap="round"/>
+<text x="467" y="928" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#1E293B">3V3 Power</text>
+<line x1="542" y1="924" x2="564" y2="924" stroke="#0F172A" stroke-width="4.5" stroke-linecap="round"/>
+<text x="571" y="928" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#1E293B">GND / Common</text>
+<line x1="676" y1="924" x2="698" y2="924" stroke="#0284C7" stroke-width="4.5" stroke-linecap="round"/>
+<text x="705" y="928" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#1E293B">SDA (GPIO21)</text>
+<line x1="806" y1="924" x2="828" y2="924" stroke="#D97706" stroke-width="4.5" stroke-linecap="round"/>
+<text x="835" y="928" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#1E293B">SCL (GPIO22)</text>
+<line x1="932" y1="924" x2="954" y2="924" stroke="#16A34A" stroke-width="4.5" stroke-linecap="round"/>
+<text x="961" y="928" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#1E293B">IN+</text>
+<line x1="1002" y1="924" x2="1024" y2="924" stroke="#2563EB" stroke-width="4.5" stroke-linecap="round"/>
+<text x="1031" y="928" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#1E293B">IN-</text>
+</svg>

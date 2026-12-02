@@ -1,0 +1,16 @@
+# ESP32-WROOM-32 Current Oscilloscope DAQ Defaults
+CONFIG_IDF_TARGET="esp32"
+
+# Maximize CPU & compiler throughput for tight acquisition loop
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
+CONFIG_COMPILER_OPTIMIZATION_PERF=y
+
+# 1 kHz FreeRTOS tick for crisp command/recovery timing
+CONFIG_FREERTOS_HZ=1000
+
+# Do not watch Core 1 idle task since Core 1 runs dedicated tight DAQ acquisition
+CONFIG_ESP_TASK_WDT_CHECK_IDLE_TASK_CPU1=n
+
+# ESP32-WROOM-32 onboard SPI flash is 4 MB (4096 KB)
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_ESPTOOLPY_FLASHSIZE="4MB"
